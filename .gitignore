@@ -49,3 +49,4 @@ example
 *.sqlite3
 *-shm
 *-wal
+
